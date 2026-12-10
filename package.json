@@ -1,13 +1,13 @@
 {
   "name": "@yu1745/dsh-web-reader",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Render and read JavaScript-heavy web pages in DeepSeek Harness",
   "author": "yu1745",
   "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22",
-    "dsh": "^0.2.2-rc.3"
+    "dsh": "^0.2.3-alpha.4"
   },
   "exports": {
     ".": "./lib/web-reader.js",
@@ -41,8 +41,9 @@
     "check": "npm run build && npm test"
   },
   "dependencies": {
-    "@deepseek-ai/dsh-credentials": "^0.2.2-rc.3",
-    "@deepseek-ai/schemastery": "^3.18.1",
+    "@deepseek-ai/cordis": "~4.2.0-alpha.3",
+    "@deepseek-ai/dsh-credentials": "0.2.3-alpha.4",
+    "@deepseek-ai/schemastery": "~3.20.0-alpha.3",
     "playwright": "1.61.0",
     "typebox": "1.1.38"
   },
